@@ -86,7 +86,7 @@
     "@cashu/cashu-ts": "4.11.0",
     "@csstools/css-tokenizer": "4.0.2",
     "@evolu/common": "8.24.1",
-    "@evolu/web": "3.6.5",
+    "@evolu/web": "3.9.1",
     "@jridgewell/trace-mapping": "0.3.31",
     "@noble/curves": "2.2.0",
     "@noble/hashes": "2.2.0",
